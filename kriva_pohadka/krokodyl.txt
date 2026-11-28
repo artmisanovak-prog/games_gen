@@ -1,19 +1,12 @@
-Karta: doma/ilustrace/krokodyl.jpg
-
-Text: tento týden sleva 90% krokodýlí slzy totální výprodej 
-
-
-
 O KROKODÝLOVI
-
 který šel do výprodeje
 
-—
 
 
-Krokodýl se jednoho dne probudil a zjistil,
+Krokodýl se jednoho dne probudil 
 
-že je zboží.
+a zjistil, že je zboží.
+
 
 Ne zvíře.
 
