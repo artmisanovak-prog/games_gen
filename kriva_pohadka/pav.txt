@@ -1,14 +1,6 @@
-Karta: images/pav.jpg
-
-Text: oko za okem. páv za pávem 
-
-
-
 O PÁVOVI
-
-Pohádka o pávovi 
-
-Oko za okem, páv za pávem – a nikdo neví proč.
+oko za okem, páv za pávem 
+– a nikdo neví proč.
 
 
 Byl jednou jeden páv, který měl tolik ok na ocase, že se mu začaly dívat zpátky. 
